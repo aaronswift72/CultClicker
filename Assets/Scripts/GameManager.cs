@@ -36,6 +36,7 @@ public class GameManager : MonoBehaviour
         healthBar.value = maxHealth;
         winPanel.SetActive(false);
         losePanel.SetActive(false);
+        audioSource.loop = true;
         audioSource.PlayOneShot(audio);
     }
 
